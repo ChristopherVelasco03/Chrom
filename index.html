@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chrom | Consultoría Power BI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- =========  NAVBAR  ========= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Chrom</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonios">Clientes</a>
+        <a href="#contacto" class="btn-nav">Hablemos</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========  HERO  ========= -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Especialistas en Power BI
+      </div>
+      <h1 class="hero-title">
+        Convierte tus datos en<br />
+        <span class="gradient-text">decisiones brillantes</span>
+      </h1>
+      <p class="hero-subtitle">
+        Diseñamos dashboards y reportes Power BI que transforman la complejidad
+        en claridad. Tu negocio merece datos que inspiren acción.
+      </p>
+      <div class="hero-cta">
+        <a href="#contacto" class="btn-primary">
+          <span>Solicitar proyecto</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#portfolio" class="btn-ghost">
+          <i class="fa-solid fa-play"></i>
+          Ver trabajos
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">+120</span>
+          <span class="stat-label">Dashboards entregados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">98%</span>
+          <span class="stat-label">Clientes satisfechos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">5+</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="dashboard-mockup">
+        <div class="mockup-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="mockup-title">Ventas · Dashboard</span>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-row kpis">
+            <div class="kpi-card">
+              <span class="kpi-label">Ingresos</span>
+              <span class="kpi-value">$2.4M</span>
+              <span class="kpi-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +18%</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Clientes</span>
+              <span class="kpi-value">8,340</span>
+              <span class="kpi-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +6%</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Conversión</span>
+              <span class="kpi-value">24.7%</span>
+              <span class="kpi-change negative"><i class="fa-solid fa-arrow-trend-down"></i> -2%</span>
+            </div>
+          </div>
+          <div class="mockup-row charts">
+            <div class="chart-bar-container">
+              <span class="chart-title">Ventas por mes</span>
+              <div class="chart-bars">
+                <div class="bar" style="--h:55%"></div>
+                <div class="bar" style="--h:72%"></div>
+                <div class="bar" style="--h:60%"></div>
+                <div class="bar" style="--h:88%"></div>
+                <div class="bar active" style="--h:95%"></div>
+                <div class="bar" style="--h:78%"></div>
+              </div>
+            </div>
+            <div class="chart-donut-container">
+              <span class="chart-title">Categorías</span>
+              <div class="donut">
+                <svg viewBox="0 0 36 36">
+                  <circle cx="18" cy="18" r="15.9" fill="none" stroke="#1e2030" stroke-width="3"/>
+                  <circle cx="18" cy="18" r="15.9" fill="none" stroke="#f5c518" stroke-width="3"
+                    stroke-dasharray="44 56" stroke-dashoffset="25" />
+                  <circle cx="18" cy="18" r="15.9" fill="none" stroke="#e8742a" stroke-width="3"
+                    stroke-dasharray="28 72" stroke-dashoffset="-19" />
+                  <circle cx="18" cy="18" r="15.9" fill="none" stroke="#00c2ff" stroke-width="3"
+                    stroke-dasharray="18 82" stroke-dashoffset="-47" />
+                </svg>
+                <div class="donut-legend">
+                  <span><i style="background:#f5c518"></i>Tech</span>
+                  <span><i style="background:#e8742a"></i>Retail</span>
+                  <span><i style="background:#00c2ff"></i>Otros</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-row">
+            <div class="sparkline-row">
+              <div class="sparkline-item">
+                <span class="spi-label">Q1</span>
+                <div class="spi-bar" style="width:60%"></div>
+                <span class="spi-val">$580K</span>
+              </div>
+              <div class="sparkline-item">
+                <span class="spi-label">Q2</span>
+                <div class="spi-bar" style="width:75%"></div>
+                <span class="spi-val">$720K</span>
+              </div>
+              <div class="sparkline-item">
+                <span class="spi-label">Q3</span>
+                <div class="spi-bar accent" style="width:90%"></div>
+                <span class="spi-val">$865K</span>
+              </div>
+              <div class="sparkline-item">
+                <span class="spi-label">Q4</span>
+                <div class="spi-bar" style="width:45%"></div>
+                <span class="spi-val">$235K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  LOGOS / HERRAMIENTAS  ========= -->
+  <section class="tools-strip">
+    <div class="container">
+      <p class="tools-label">Herramientas & tecnologías</p>
+      <div class="tools-track">
+        <div class="tools-list">
+          <span class="tool"><i class="fa-solid fa-chart-bar"></i> Power BI</span>
+          <span class="tool"><i class="fa-solid fa-database"></i> SQL Server</span>
+          <span class="tool"><i class="fa-brands fa-microsoft"></i> Azure</span>
+          <span class="tool"><i class="fa-solid fa-table"></i> Excel</span>
+          <span class="tool"><i class="fa-solid fa-layer-group"></i> DAX</span>
+          <span class="tool"><i class="fa-solid fa-code"></i> Power Query</span>
+          <span class="tool"><i class="fa-solid fa-cloud"></i> Fabric</span>
+          <span class="tool"><i class="fa-solid fa-link"></i> Dataverse</span>
+          <!-- duplicate para loop -->
+          <span class="tool"><i class="fa-solid fa-chart-bar"></i> Power BI</span>
+          <span class="tool"><i class="fa-solid fa-database"></i> SQL Server</span>
+          <span class="tool"><i class="fa-brands fa-microsoft"></i> Azure</span>
+          <span class="tool"><i class="fa-solid fa-table"></i> Excel</span>
+          <span class="tool"><i class="fa-solid fa-layer-group"></i> DAX</span>
+          <span class="tool"><i class="fa-solid fa-code"></i> Power Query</span>
+          <span class="tool"><i class="fa-solid fa-cloud"></i> Fabric</span>
+          <span class="tool"><i class="fa-solid fa-link"></i> Dataverse</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  SERVICIOS  ========= -->
+  <section class="section servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">¿Qué hacemos?</p>
+        <h2>Servicios diseñados para <span class="gradient-text">impulsar tu negocio</span></h2>
+        <p class="section-desc">Desde la integración de datos hasta reportes interactivos, cubrimos todo el ecosistema Power BI.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card featured">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Dashboards Ejecutivos</h3>
+          <p>Reportes interactivos con KPIs en tiempo real para que la dirección tome decisiones informadas de un vistazo.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Diseño UX/UI orientado a negocio</li>
+            <li><i class="fa-solid fa-check"></i> Actualización automática de datos</li>
+            <li><i class="fa-solid fa-check"></i> Acceso móvil y web</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <h3>Modelado de Datos</h3>
+          <p>Arquitectura de datos robusta con relaciones optimizadas y medidas DAX de alto rendimiento.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Modelo estrella / copo de nieve</li>
+            <li><i class="fa-solid fa-check"></i> Optimización de consultas</li>
+            <li><i class="fa-solid fa-check"></i> Medidas DAX avanzadas</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-plug"></i>
+          </div>
+          <h3>Integración de Fuentes</h3>
+          <p>Conectamos Power BI con cualquier origen: ERP, CRM, APIs, hojas de cálculo, bases de datos en la nube.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> +50 conectores nativos</li>
+            <li><i class="fa-solid fa-check"></i> ETL con Power Query</li>
+            <li><i class="fa-solid fa-check"></i> Pipelines en Azure Data Factory</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Formación Empresarial</h3>
+          <p>Capacitamos a tu equipo para que sean autosuficientes con Power BI y aprovechen al máximo la herramienta.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Talleres presenciales y online</li>
+            <li><i class="fa-solid fa-check"></i> Material personalizado</li>
+            <li><i class="fa-solid fa-check"></i> Soporte post-formación</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3>Auditoría & Optimización</h3>
+          <p>Analizamos tus reportes existentes, detectamos ineficiencias y los dejamos funcionando al 100%.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Diagnóstico de rendimiento</li>
+            <li><i class="fa-solid fa-check"></i> Reescritura de medidas DAX</li>
+            <li><i class="fa-solid fa-check"></i> Best practices aplicadas</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3>BI + Inteligencia Artificial</h3>
+          <p>Integramos Copilot, Q&A natural y modelos de ML directamente en tus reportes Power BI.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Power BI Copilot</li>
+            <li><i class="fa-solid fa-check"></i> Análisis predictivo</li>
+            <li><i class="fa-solid fa-check"></i> Narración automática de insights</li>
+          </ul>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  PROCESO  ========= -->
+  <section class="section proceso" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">¿Cómo trabajamos?</p>
+        <h2>Un proceso <span class="gradient-text">claro y sin sorpresas</span></h2>
+        <p class="section-desc">De la consulta inicial al dashboard en producción, con comunicación constante en cada paso.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Consulta gratuita</h3>
+            <p>Escuchamos tus objetivos de negocio, tus fuentes de datos y definimos el alcance del proyecto.</p>
+          </div>
+        </div>
+        <div class="step-connector"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Propuesta & planificación</h3>
+            <p>Entregamos una propuesta detallada con cronograma, entregables y presupuesto fijo. Sin sorpresas.</p>
+          </div>
+        </div>
+        <div class="step-connector"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Diseño & desarrollo</h3>
+            <p>Construimos el modelo de datos y los reportes con iteraciones semanales para tu validación.</p>
+          </div>
+        </div>
+        <div class="step-connector"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Entrega & soporte</h3>
+            <p>Desplegamos en producción, capacitamos al equipo y ofrecemos soporte post-entrega incluido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  PORTFOLIO  ========= -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Casos de éxito</p>
+        <h2>Proyectos que <span class="gradient-text">hablan por sí solos</span></h2>
+        <p class="section-desc">Cada proyecto tiene una historia. Aquí van algunas de las que más nos enorgullecen.</p>
+      </div>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card large">
+          <div class="portfolio-img retail"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Retail</span>
+            <h3>Dashboard 360° de Ventas</h3>
+            <p>Consolidamos 8 fuentes de datos de una cadena de 40 tiendas en un solo reporte ejecutivo. Reducción del 70% en tiempo de reporting.</p>
+            <div class="portfolio-metrics">
+              <span><i class="fa-solid fa-clock"></i> 70% menos tiempo</span>
+              <span><i class="fa-solid fa-store"></i> 40 tiendas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img finance"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Finanzas</span>
+            <h3>Control Financiero en Tiempo Real</h3>
+            <p>P&L dinámico, flujo de caja y análisis de desviaciones actualizado cada hora desde ERP SAP.</p>
+            <div class="portfolio-metrics">
+              <span><i class="fa-solid fa-bolt"></i> Datos en tiempo real</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img logistics"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Logística</span>
+            <h3>Mapa de Entregas Interactivo</h3>
+            <p>Seguimiento geoespacial de rutas, KPIs de entrega puntual e integración con GPS en tiempo real.</p>
+            <div class="portfolio-metrics">
+              <span><i class="fa-solid fa-location-dot"></i> Geoespacial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img hr"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Recursos Humanos</span>
+            <h3>People Analytics Dashboard</h3>
+            <p>Rotación, desempeño, absentismo y clima laboral en un cuadro de mando integral para RRHH.</p>
+            <div class="portfolio-metrics">
+              <span><i class="fa-solid fa-users"></i> +500 empleados</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  TESTIMONIOS  ========= -->
+  <section class="section testimonios" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Lo que dicen los clientes</p>
+        <h2>La confianza es nuestro <span class="gradient-text">mejor indicador</span></h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Chrom transformó completamente cómo tomamos decisiones. Nuestro dashboard de ventas es ahora la herramienta más usada en la empresa."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#f5c518,#e8742a)">MR</div>
+            <div>
+              <strong>María Rodríguez</strong>
+              <span>Directora Comercial, RetailPro</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Entregaron en tiempo récord y el modelo de datos es impecable. Llevamos 2 años usando el mismo reporte sin cambios estructurales."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#00c2ff,#0070f3)">JL</div>
+            <div>
+              <strong>Jorge López</strong>
+              <span>CFO, FinGroup Capital</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"La formación que recibió nuestro equipo fue de un nivel altísimo. Ahora somos autosuficientes y seguimos creciendo en Power BI."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#7c3aed,#c026d3)">AS</div>
+            <div>
+              <strong>Ana Suárez</strong>
+              <span>Head of Data, TechCo Solutions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Lo que más valoro es la claridad en la comunicación. Siempre supe exactamente en qué punto estaba el proyecto. 100% recomendable."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#10b981,#059669)">PM</div>
+            <div>
+              <strong>Pablo Merino</strong>
+              <span>Operations Manager, LogiFleet</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========  CTA BANNER  ========= -->
+  <section class="cta-banner">
+    <div class="cta-orb cta-orb-1"></div>
+    <div class="cta-orb cta-orb-2"></div>
+    <div class="container cta-content">
+      <div class="cta-text">
+        <h2>¿Listo para ver tus datos de otra forma?</h2>
+        <p>Primera consulta gratuita. Sin compromiso. Resultados reales.</p>
+      </div>
+      <a href="#contacto" class="btn-primary large">
+        <span>Empezar ahora</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========  CONTACTO  ========= -->
+  <section class="section contacto" id="contacto">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-tag">Contacto</p>
+        <h2>Hablemos de tu <span class="gradient-text">próximo proyecto</span></h2>
+        <p class="contact-desc">
+          Cuéntanos qué necesitas y te responderemos en menos de 24 horas con una propuesta personalizada.
+        </p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>hola@chrom.consultoria</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+34 600 000 000</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>linkedin.com/company/chrom-bi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Tu empresa" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio">
+            <option value="">Selecciona un servicio</option>
+            <option>Dashboards Ejecutivos</option>
+            <option>Modelado de Datos</option>
+            <option>Integración de Fuentes</option>
+            <option>Formación Empresarial</option>
+            <option>Auditoría & Optimización</option>
+            <option>BI + Inteligencia Artificial</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full">
+          <span>Enviar mensaje</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fa-solid fa-circle-check"></i>
+          ¡Mensaje enviado! Te contactaremos pronto.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========  FOOTER  ========= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">Chrom</span>
+        </a>
+        <p>Consultoría especializada en Power BI. Transformamos datos en ventajas competitivas.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Dashboards Ejecutivos</a></li>
+          <li><a href="#servicios">Modelado de Datos</a></li>
+          <li><a href="#servicios">Integración de Fuentes</a></li>
+          <li><a href="#servicios">Formación Empresarial</a></li>
+          <li><a href="#servicios">BI + Inteligencia Artificial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#proceso">Nuestro proceso</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Tips de Power BI y tendencias de datos en tu bandeja de entrada.</p>
+        <div class="newsletter">
+          <input type="email" placeholder="tu@email.com" />
+          <button aria-label="Suscribirse"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Chrom Consultoría. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
